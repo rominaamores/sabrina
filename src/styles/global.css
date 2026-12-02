@@ -101,3 +101,22 @@
     opacity: 0;
   }
 }
+/* 4. Cursor personalizado de Inicio */
+
+@media (hover: hover) and (pointer: fine) {
+  .cursor-inicio,
+  .cursor-inicio * {
+    cursor:
+      url("../../pack/imagenes/cursor-inicio.png") 16 16,
+      auto;
+  }
+
+  .cursor-inicio a,
+  .cursor-inicio a *,
+  .cursor-inicio button,
+  .cursor-inicio button * {
+    cursor:
+      url("../../pack/imagenes/cursor-inicio.png") 16 16,
+      pointer;
+  }
+}
