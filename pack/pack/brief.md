@@ -104,7 +104,7 @@ Cada página se organiza en secciones con contenido y distribución específicos
 - **Título:** Bienvenida a Sabrina
 - **Texto:** Aquí encontrarás prendas de segunda mano llenas de estilo, listas para comenzar una nueva historia contigo. Explora nuestra selección de ropa femenina, descubre piezas únicas y crea looks que reflejen tu personalidad sin gastar de más. Queremos inspirarte a experimentar con tu estilo y darle una segunda oportunidad a tus prendas favoritas.
 - **Elementos:** Eslogan destacado: «Luce bien por dentro y por fuera».
-- **Imágenes:** `pack/imagenes/foto-principal.jpg.jpeg` — texto alternativo: «Foto principal de Sabrina».
+- **Imágenes:** `pack/imagenes/foto-principal.jpeg` — texto alternativo: «Foto principal de Sabrina».
 - **Botones:** Descubre el catálogo → `/catalogo`
 - **Disposición:**
   - **Celular:** imagen principal grande en la parte superior. Debajo se presentan el título, el eslogan, el texto de bienvenida y el botón, organizados verticalmente.
@@ -124,7 +124,7 @@ Cada página se organiza en secciones con contenido y distribución específicos
   Creemos que cada prenda puede tener una nueva historia. Por eso, reunimos opciones femeninas, versátiles y accesibles para que explores tu estilo, experimentes con la moda y encuentres piezas que te hagan sentir bien.
 
 - **Elementos:** Se destacan mediante `<span>` la palabra «especiales» y la frase «reflejen tu personalidad», ambas del primer párrafo, para dar énfasis visual a conceptos relacionados con la identidad de Sabrina.
-- **Imágenes:** `pack/imagenes/foto-personal.jpg.jpeg` — texto alternativo: «Foto personal de Sabrina».
+- **Imágenes:** `pack/imagenes/foto-personal.jpeg` — texto alternativo: «Foto personal de Sabrina».
 - **Botones:** ninguno.
 - **Disposición:**
   - **Celular:** fotografía grande en la parte superior. Debajo se presentan el título y los dos párrafos de texto, con las palabras y frases destacadas.
@@ -174,18 +174,18 @@ Los nombres de las prendas utilizan el color `marca-contraste`, mientras que los
 
 | Prenda | Archivo en `pack/imagenes/` | Texto alternativo |
 |---|---|---|
-| 1 | `prenda-01-falda-jean.jpg.jpeg` | Falda jean |
-| 2 | `prenda-02-saco-rosado.jpg.jpeg` | Saco rosado |
-| 3 | `prenda-03-top-negro.jpg.jpeg` | Top negro |
-| 4 | `prenda-04-falda-cuadros-negra.jpg.jpeg` | Falda de cuadros negra |
-| 5 | `prenda-05-top-beige.jpg.jpeg` | Top beige de manga larga |
-| 6 | `prenda-06-top-blanco.jpg.jpeg` | Top blanco |
-| 7 | `prenda-07-vestido-celeste.jpg.jpeg` | Vestido ajustado celeste |
-| 8 | `prenda-08-top-rosado.jpg.jpeg` | Top rosado |
-| 9 | `prenda-09-vestido-floral.jpg.jpeg` | Vestido floral |
-| 10 | `prenda-10-falda-cuadros-morada.jpg.jpeg` | Falda de cuadros morada |
-| 11 | `prenda-11-falda-cuadros-roja.jpg.jpeg` | Falda de cuadros roja |
-| 12 | `prenda-12-falda-plisada.jpg.jpeg` | Falda plisada |
+| 1 | `prenda-01-falda-jean.jpeg` | Falda jean |
+| 2 | `prenda-02-saco-rosado.jpeg` | Saco rosado |
+| 3 | `prenda-03-top-negro.jpeg` | Top negro |
+| 4 | `prenda-04-falda-cuadros-negra.jpeg` | Falda de cuadros negra |
+| 5 | `prenda-05-top-beige.jpeg` | Top beige de manga larga |
+| 6 | `prenda-06-top-blanco.jpeg` | Top blanco |
+| 7 | `prenda-07-vestido-celeste.jpeg` | Vestido ajustado celeste |
+| 8 | `prenda-08-top-rosado.jpeg` | Top rosado |
+| 9 | `prenda-09-vestido-floral.jpeg` | Vestido floral |
+| 10 | `prenda-10-falda-cuadros-morada.jpeg` | Falda de cuadros morada |
+| 11 | `prenda-11-falda-cuadros-roja.jpeg` | Falda de cuadros roja |
+| 12 | `prenda-12-falda-plisada.jpeg` | Falda plisada |
 
 - **Botones:** ninguno.
 - **Disposición:**

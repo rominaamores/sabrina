@@ -111,7 +111,7 @@ No inventes información de la marca ni datos de contacto adicionales.
 
 **Terminado cuando:**
 - Se muestra el título «Bienvenida a Sabrina» y el texto exacto del brief.
-- La imagen `pack/imagenes/foto-principal.jpg.jpeg` aparece con su texto alternativo «Foto principal de Sabrina».
+- La imagen `pack/imagenes/foto-principal.jpeg` aparece con su texto alternativo «Foto principal de Sabrina».
 - Se presenta el eslogan «Luce bien por dentro y por fuera».
 - El botón «Descubre el catálogo» lleva a `/catalogo`.
 - La imagen se importa utilizando `astro:assets` y el componente `<Image />`.
@@ -142,7 +142,7 @@ No inventes información de la marca ni datos de contacto adicionales.
 
 **Terminado cuando:**
 - Aparece el título «Nuestra historia» y los dos párrafos originales sin cambios.
-- Se muestra `pack/imagenes/foto-personal.jpg.jpeg` con el texto alternativo «Foto personal de Sabrina».
+- Se muestra `pack/imagenes/foto-personal.jpeg` con el texto alternativo «Foto personal de Sabrina».
 - Se destacan mediante `<span>` la palabra «especiales» y la frase «reflejen tu personalidad», ambas del primer párrafo.
 - La fotografía aparece a la izquierda y el texto a la derecha en computadora, de acuerdo con la distribución aprobada.
 - Se utiliza `<Image />` de `astro:assets` para la fotografía.
