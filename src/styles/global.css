@@ -25,12 +25,12 @@
 }
 
 /*
-  Roslindale: archivo de prueba.
+  LT Cushion: archivo de prueba.
   Confirmar licencia antes de publicar el sitio.
 */
 @font-face {
-  font-family: "Roslindale Display Narrow";
-  src: url("../../pack/fuentes/Roslindale-DisplayNarrowBlack-Testing.ttf") format("truetype");
+  font-family: "LT Cushion";
+  src: url("../../pack/fuentes/LTCushion-Black.ttf") format("truetype");
   font-weight: 900;
   font-style: normal;
   font-display: swap;
@@ -49,7 +49,7 @@
   --color-marca: #e8989a;
   --color-marca-contraste: #721819;
 
-  --font-titulos: "Roslindale Display Narrow", sans-serif;
+  --font-titulos: "LT Cushion", serif;
   --font-texto: "General Sans", sans-serif;
 
   --radius-marca: 9999px;

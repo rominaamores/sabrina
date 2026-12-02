@@ -46,7 +46,7 @@ Archivos (`.woff2`, `.woff`, `.ttf` u `.otf`) en `pack/fuentes/`. Solo fuentes c
 
 | Uso | Nombre de la fuente | Archivo(s) en `pack/fuentes/` | Grosores |
 | --- | --- | --- | --- |
-| Títulos | Roslindale Display Narrow | POR DEFINIR | POR DEFINIR |
+| Títulos | LT Cushion Display Narrow | POR DEFINIR | POR DEFINIR |
 | Texto | General Sans | POR DEFINIR | Semibold, Regular |
 
 Nota: el plan especifica los nombres de las tipografías, pero no los nombres exactos de sus archivos ni sus licencias.

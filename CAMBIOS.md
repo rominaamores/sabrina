@@ -43,4 +43,4 @@ Una entrada por tarea terminada, la más reciente arriba. La escribe el agente a
 ## 2026-11-03 · Prompt 01 · Identidad
 
 - Archivos: src/styles/global.css, src/components/ui/Contenedor.astro, src/datos/sitio.ts
-- Qué cambió: Se aplicaron los siete colores aprobados de Sabrina y se configuraron las tipografías locales General Sans y Roslindale Display Narrow en global.css. Se establecieron las esquinas de 9999px, el grosor de borde de 0px y la sombra none. Se revisó Contenedor.astro y se confirmó que utiliza max-w-5xl. También se revisó sitio.ts y se confirmó que la animación ya estaba configurada como sutil. Se ejecutó npm run verificar y terminó sin errores.
+- Qué cambió: Se aplicaron los siete colores aprobados de Sabrina y se configuraron las tipografías locales General Sans y Rosindale Narrow en global.css. Se establecieron las esquinas de 9999px, el grosor de borde de 0px y la sombra none. Se revisó Contenedor.astro y se confirmó que utiliza max-w-5xl. También se revisó sitio.ts y se confirmó que la animación ya estaba configurada como sutil. Se ejecutó npm run verificar y terminó sin errores.

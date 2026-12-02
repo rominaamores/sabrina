@@ -45,12 +45,12 @@ Las tipografías se encuentran en `pack/fuentes/` y se utilizan para diferenciar
 
 | Uso | Nombre de la fuente | Archivo(s) en `pack/fuentes/` | Grosores |
 |---|---|---|---|
-| Títulos | Roslindale Display Narrow | `Roslindale-DisplayNarrowBlack-Testing.ttf` | Black (900) |
+| Títulos | LT Cushion Display Narrow | `LT Cushion-DisplayNarrowBlack-Testing.ttf` | Black (900) |
 | Texto | General Sans | `GeneralSans-Regular.ttf`, `GeneralSans-Semibold.ttf` | Regular (400), Semibold (600) |
 
-Roslindale Display Narrow se utiliza en los títulos principales para reforzar la personalidad femenina de Sabrina. General Sans se emplea en párrafos, descripciones, botones, precios y elementos de navegación para facilitar la lectura.
+LT Cushion Display Narrow se utiliza en los títulos principales para reforzar la personalidad femenina de Sabrina. General Sans se emplea en párrafos, descripciones, botones, precios y elementos de navegación para facilitar la lectura.
 
-La versión Testing de Roslindale requiere verificar sus permisos de uso antes de una publicación comercial.
+La versión Testing de LT Cushion requiere verificar sus permisos de uso antes de una publicación comercial.
 
 ## 5. Forma
 

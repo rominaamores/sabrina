@@ -29,10 +29,10 @@
   - `marca`: `#e8989a`
   - `marca-contraste`: `#721819`
 - Las tipografías utilizan `@font-face` desde `pack/fuentes/`, con los archivos:
-  - `Roslindale-DisplayNarrowBlack-Testing.ttf` para títulos, grosor 900.
+  - `LT Cushion-DisplayNarrowBlack-Testing.ttf` para títulos, grosor 900.
   - `GeneralSans-Regular.ttf` para textos, grosor 400.
   - `GeneralSans-Semibold.ttf` para textos destacados, grosor 600.
-- Se utilizan las fuentes como recursos del proyecto académico, sin asumir una licencia comercial para la versión Testing de Roslindale.
+- Se utilizan las fuentes como recursos del proyecto académico, sin asumir una licencia comercial para la versión Testing de LT Cushion.
 - La forma corresponde a `9999px`, `0px`, `none` y `max-w-5xl`, con animación `sutil`.
 - Se ve bien a 360, 768 y 1280 px, sin scroll horizontal.
 - `npm run verificar` termina sin errores.
