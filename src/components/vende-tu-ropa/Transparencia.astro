@@ -1,0 +1,51 @@
+---
+/*
+  Condiciones y transparencia del proceso de venta.
+*/
+
+const condiciones = [
+  {
+    titulo: "Acuerdos claros",
+    descripcion:
+      "Definimos contigo las condiciones y el plazo de publicación de tus prendas antes de comenzar.",
+  },
+  {
+    titulo: "Devoluciones",
+    descripcion:
+      "Si una prenda no se vende, coordinamos su devolución o acordamos una extensión del plazo.",
+  },
+  {
+    titulo: "Entregas coordinadas",
+    descripcion:
+      "Somos una tienda digital sin local físico. Coordinamos las entregas por WhatsApp, mediante puntos de encuentro acordados o mensajería.",
+  },
+];
+---
+
+<section class="px-6 py-16 md:py-20">
+  <div class="mx-auto max-w-6xl">
+    <h2 class="text-center font-texto text-3xl font-semibold text-marca-contraste md:text-4xl">
+      Confianza y transparencia
+    </h2>
+
+    <p class="mx-auto mt-5 max-w-2xl text-center font-texto text-texto-suave">
+      Queremos que te sientas segura durante todo el proceso.
+    </p>
+
+    <div class="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
+      {
+        condiciones.map((condicion) => (
+          <article class="flex flex-col items-center rounded-2xl bg-borde px-8 py-10 text-center">
+            <h3 class="font-texto text-xl font-semibold text-marca-contraste">
+              {condicion.titulo}
+            </h3>
+
+            <div class="my-5 h-0.5 w-10 rounded-full bg-marca" aria-hidden="true" />
+
+            <p class="font-texto leading-relaxed text-texto-suave">{condicion.descripcion}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

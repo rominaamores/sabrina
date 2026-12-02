@@ -23,6 +23,7 @@ export const menu: { texto: string; href: string }[] = [
   { texto: "Inicio", href: "/" },
   { texto: "Sobre Sabrina", href: "/bio" },
   { texto: "Catálogo", href: "/catalogo" },
+  { texto: "Vende tu ropa", href: "/vende-tu-ropa" },
   { texto: "Contacto", href: "/contacto" },
 ];
 

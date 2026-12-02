@@ -1,0 +1,37 @@
+---
+/*
+  Bienvenida de la página Vende tu ropa.
+*/
+
+const mensaje = encodeURIComponent(
+  "¡Hola, Sabrina! Me interesa vender mi ropa a través de ustedes",
+);
+
+const whatsapp = `https://wa.me/593987097831?text=${mensaje}`;
+---
+
+<section class="px-6 py-16 text-center md:py-24">
+  <div class="mx-auto max-w-4xl">
+    <p class="mb-5 font-texto text-xs font-semibold tracking-widest text-marca-contraste uppercase">
+      Moda circular · Sabrina
+    </p>
+
+    <h1 class="font-titulos text-5xl text-marca-contraste md:text-7xl">
+      Tu ropa merece otra historia.
+    </h1>
+
+    <p class="mx-auto mt-6 max-w-2xl font-texto text-lg leading-relaxed text-texto-suave">
+      Renueva tu armario, genera ingresos y dales una segunda oportunidad a tus prendas. Sabrina se
+      encarga de venderlas.
+    </p>
+
+    <a
+      href={whatsapp}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="mt-8 inline-block rounded-full bg-marca px-8 py-4 font-texto font-semibold text-marca-contraste transition-colors hover:bg-marca-contraste hover:text-superficie"
+    >
+      Quiero vender mi ropa
+    </a>
+  </div>
+</section>

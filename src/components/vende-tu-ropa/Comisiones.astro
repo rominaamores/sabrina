@@ -1,0 +1,75 @@
+---
+/*
+  Distribución de ganancias y comisión de Sabrina.
+*/
+
+const ejemplos = [
+  { precio: "$10.00", propietaria: "$7.00", sabrina: "$3.00" },
+  { precio: "$15.00", propietaria: "$10.50", sabrina: "$4.50" },
+  { precio: "$20.00", propietaria: "$14.00", sabrina: "$6.00" },
+  { precio: "$25.00", propietaria: "$17.50", sabrina: "$7.50" },
+];
+---
+
+<section class="px-6 py-12 md:py-16">
+  <div class="mx-auto max-w-5xl">
+    <h2 class="text-center font-texto text-3xl font-semibold text-marca-contraste md:text-4xl">
+      ¿Cuánto puedes ganar?
+    </h2>
+
+    <div class="mt-10 rounded-2xl bg-superficie p-6 md:p-12">
+      <div class="grid grid-cols-2 gap-4 text-center">
+        <div>
+          <p class="font-texto text-5xl font-semibold text-marca-contraste md:text-7xl">70%</p>
+          <p class="mt-3 font-texto font-semibold text-texto">Para ti</p>
+        </div>
+
+        <div>
+          <p class="font-texto text-5xl font-semibold text-marca-contraste md:text-7xl">30%</p>
+          <p class="mt-3 font-texto font-semibold text-texto">Para Sabrina</p>
+        </div>
+      </div>
+
+      <div class="mt-8 flex h-5 overflow-hidden rounded-full" aria-hidden="true">
+        <div class="w-[70%] bg-marca-contraste"></div>
+        <div class="w-[30%] bg-marca"></div>
+      </div>
+
+      <div class="mt-8 text-center">
+        <p class="font-texto text-lg font-semibold text-marca-contraste">Sin pagos anticipados</p>
+
+        <p class="mt-2 font-texto text-texto-suave">Solo ganamos cuando tu prenda se vende.</p>
+      </div>
+
+      <div class="mt-10 border-t border-borde pt-8">
+        <h3 class="text-center font-texto text-xl font-semibold text-marca-contraste">
+          Ejemplos de ganancias
+        </h3>
+
+        <div class="mt-6 overflow-x-auto">
+          <table class="w-full text-center font-texto text-sm md:text-base">
+            <thead class="bg-fondo text-marca-contraste">
+              <tr>
+                <th scope="col" class="p-3">Precio de venta</th>
+                <th scope="col" class="p-3">Tú recibes</th>
+                <th scope="col" class="p-3">Sabrina</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              {
+                ejemplos.map((ejemplo) => (
+                  <tr class="border-b border-borde">
+                    <td class="p-3">{ejemplo.precio}</td>
+                    <td class="p-3 font-semibold text-marca-contraste">{ejemplo.propietaria}</td>
+                    <td class="p-3">{ejemplo.sabrina}</td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

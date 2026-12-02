@@ -1,0 +1,34 @@
+---
+/*
+  Llamado a la acción final para vender ropa.
+*/
+
+const mensaje = encodeURIComponent(
+  "¡Hola, Sabrina! Me interesa vender mi ropa a través de ustedes",
+);
+
+const whatsapp = `https://wa.me/593987097831?text=${mensaje}`;
+---
+
+<section class="px-6 py-12 md:py-16">
+  <div class="mx-auto max-w-4xl rounded-2xl bg-superficie px-8 py-12 text-center md:px-16 md:py-16">
+    <h2
+      class="mx-auto max-w-2xl font-texto text-3xl font-semibold text-marca-contraste md:text-4xl"
+    >
+      ¿Lista para darle una segunda vida a tu ropa?
+    </h2>
+
+    <p class="mx-auto mt-6 max-w-xl font-texto text-lg leading-relaxed text-texto">
+      Renueva tu armario, genera ingresos y deja que Sabrina se encargue del resto.
+    </p>
+
+    <a
+      href={whatsapp}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="mx-auto mt-8 block w-full max-w-xl rounded-full bg-marca px-8 py-4 font-texto font-semibold text-marca-contraste transition-colors hover:bg-marca-contraste hover:text-superficie"
+    >
+      Escríbenos por WhatsApp
+    </a>
+  </div>
+</section>

@@ -1,0 +1,50 @@
+---
+/*
+  Requisitos para vender prendas a través de Sabrina.
+*/
+
+const requisitos = [
+  {
+    titulo: "Buen estado",
+    descripcion: "Sin roturas ni daños significativos.",
+  },
+  {
+    titulo: "Limpias y cuidadas",
+    descripcion: "Sin manchas permanentes.",
+  },
+  {
+    titulo: "Estilo Sabrina",
+    descripcion: "Prendas que se ajusten a nuestra identidad.",
+  },
+  {
+    titulo: "Información clara",
+    descripcion: "Indica la talla y las características de cada prenda.",
+  },
+];
+---
+
+<section class="px-6 py-12 md:py-16">
+  <div class="mx-auto max-w-5xl">
+    <h2 class="text-center font-texto text-3xl font-semibold text-marca-contraste md:text-4xl">
+      ¿Qué prendas recibimos?
+    </h2>
+
+    <p class="mx-auto mt-4 max-w-2xl text-center font-texto text-texto-suave">
+      Antes de vender tu ropa con Sabrina, asegúrate de que cumpla con estos requisitos.
+    </p>
+
+    <div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2">
+      {
+        requisitos.map((requisito) => (
+          <article class="rounded-2xl bg-superficie p-7">
+            <h3 class="font-texto text-xl font-semibold text-marca-contraste">
+              {requisito.titulo}
+            </h3>
+
+            <p class="mt-3 font-texto leading-relaxed text-texto-suave">{requisito.descripcion}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
