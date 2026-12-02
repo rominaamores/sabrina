@@ -27,6 +27,7 @@ const prendas = [
     descripcion:
       "Minifalda jean de tiro alto con lavado desteñido, detalles rasgados y un volante plisado con dobladillo deshilachado.",
     precio: "$15,00",
+    talla: "XS",
     imagen: prenda01,
     alt: "falda jean",
   },
@@ -35,6 +36,7 @@ const prendas = [
     descripcion:
       "Bolero corto color rosa pastel, de manga larga, con cierre frontal de lazo de satén.",
     precio: "$5,00",
+    talla: "S",
     imagen: prenda02,
     alt: "saco rosado",
   },
@@ -43,6 +45,7 @@ const prendas = [
     descripcion:
       "Top corto negro con escote corazón, fruncido central y tirantes con cadenas doradas.",
     precio: "$7,00",
+    talla: "S",
     imagen: prenda03,
     alt: "top negro",
   },
@@ -50,6 +53,7 @@ const prendas = [
     titulo: "Falda de cuadros negra",
     descripcion: "Minifalda de corte recto con estampado de cuadros en negro, blanco y rojo.",
     precio: "$7,00",
+    talla: "S",
     imagen: prenda04,
     alt: "falda de cuadros negra",
   },
@@ -57,6 +61,7 @@ const prendas = [
     titulo: "Top beige de manga larga",
     descripcion: "Top corto en beige con rayas negras, manga larga y escote redondo.",
     precio: "$15,00",
+    talla: "S",
     imagen: prenda05,
     alt: "top beige de manga larga",
   },
@@ -65,6 +70,7 @@ const prendas = [
     descripcion:
       "Top corto blanco con escote redondo y bordes negros, adornado con un lazo negro y broche circular de perlas.",
     precio: "$8,00",
+    talla: "S",
     imagen: prenda06,
     alt: "top blanco",
   },
@@ -72,6 +78,7 @@ const prendas = [
     titulo: "Vestido ajustado celeste",
     descripcion: "Vestido corto ajustado en azul celeste, con cuello polo en V y manga corta.",
     precio: "$15,00",
+    talla: "XS",
     imagen: prenda07,
     alt: "vestido ajustado celeste",
   },
@@ -79,6 +86,7 @@ const prendas = [
     titulo: "Top rosado",
     descripcion: "Top sin mangas en rosa palo, con cuello polo en V y ajuste entallado.",
     precio: "$20,00",
+    talla: "S",
     imagen: prenda08,
     alt: "top rosado",
   },
@@ -87,6 +95,7 @@ const prendas = [
     descripcion:
       "Vestido corto blanco con estampado de rosas rosadas, corsé con escote corazón, mangas abullonadas y falda de volantes en capas.",
     precio: "$20,00",
+    talla: "XS",
     imagen: prenda09,
     alt: "vestido floral",
   },
@@ -95,6 +104,7 @@ const prendas = [
     descripcion:
       "Minifalda plisada de tiro alto con estampado de cuadros en tonos rosa, morado y negro.",
     precio: "$10,00",
+    talla: "S",
     imagen: prenda10,
     alt: "falda de cuadros morada",
   },
@@ -103,6 +113,7 @@ const prendas = [
     descripcion:
       "Una prenda original que puedes llevar con diferentes tops para crear diferentes estilos.",
     precio: "$10,00",
+    talla: "S",
     imagen: prenda11,
     alt: "falda de cuadros roja.",
   },
@@ -110,6 +121,7 @@ const prendas = [
     titulo: "Falda plisada",
     descripcion: "Una prenda coqueta y juvenil para crear outfits llenos de personalidad.",
     precio: "$10,00",
+    talla: "S",
     imagen: prenda12,
     alt: "falda plisada",
   },
@@ -144,7 +156,10 @@ const prendas = [
                 {prenda.descripcion}
               </p>
 
-              <p class="font-texto text-lg font-semibold text-marca-contraste">{prenda.precio}</p>
+              <div class="flex items-center justify-between gap-2">
+                <p class="font-texto text-lg font-semibold text-marca-contraste">{prenda.precio}</p>
+                <p class="font-texto text-sm text-texto-suave">Talla {prenda.talla}</p>
+              </div>
             </div>
           </article>
         ))
