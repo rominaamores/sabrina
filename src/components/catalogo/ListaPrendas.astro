@@ -20,6 +20,18 @@ import prenda09 from "../../../pack/imagenes/prenda-09-vestido-floral.jpeg";
 import prenda10 from "../../../pack/imagenes/prenda-10-falda-cuadros-morada.jpeg";
 import prenda11 from "../../../pack/imagenes/prenda-11-falda-cuadros-roja.jpeg";
 import prenda12 from "../../../pack/imagenes/prenda-12-falda-plisada.jpeg";
+import outfit01 from "../../../pack/imagenes/falda-jean-outfit.png";
+import outfit02 from "../../../pack/imagenes/saco-rosado-outfit.png";
+import outfit03 from "../../../pack/imagenes/top-negro-outfit.png";
+import outfit04 from "../../../pack/imagenes/falda-cuadros-negros-outfit.png";
+import outfit05 from "../../../pack/imagenes/top-beige-outfit.png";
+import outfit06 from "../../../pack/imagenes/top-blanco-outfit.png";
+import outfit07 from "../../../pack/imagenes/vestido-celeste-outfit.png";
+import outfit08 from "../../../pack/imagenes/top-rosado-outfit.png";
+import outfit09 from "../../../pack/imagenes/vestido-floral-outfit.png";
+import outfit10 from "../../../pack/imagenes/falda-cuadros-morada-outfit.png";
+import outfit11 from "../../../pack/imagenes/falda-cuadros-roja-outfit.png";
+import outfit12 from "../../../pack/imagenes/falda-plisada-outfit.png";
 
 const prendas = [
   {
@@ -29,6 +41,7 @@ const prendas = [
     precio: "$15,00",
     talla: "XS",
     imagen: prenda01,
+    outfit: outfit01,
     alt: "falda jean",
   },
   {
@@ -38,6 +51,7 @@ const prendas = [
     precio: "$5,00",
     talla: "S",
     imagen: prenda02,
+    outfit: outfit02,
     alt: "saco rosado",
   },
   {
@@ -47,6 +61,7 @@ const prendas = [
     precio: "$7,00",
     talla: "S",
     imagen: prenda03,
+    outfit: outfit03,
     alt: "top negro",
   },
   {
@@ -55,6 +70,7 @@ const prendas = [
     precio: "$7,00",
     talla: "S",
     imagen: prenda04,
+    outfit: outfit04,
     alt: "falda de cuadros negra",
   },
   {
@@ -63,6 +79,7 @@ const prendas = [
     precio: "$15,00",
     talla: "S",
     imagen: prenda05,
+    outfit: outfit05,
     alt: "top beige de manga larga",
   },
   {
@@ -72,6 +89,7 @@ const prendas = [
     precio: "$8,00",
     talla: "S",
     imagen: prenda06,
+    outfit: outfit06,
     alt: "top blanco",
   },
   {
@@ -80,6 +98,7 @@ const prendas = [
     precio: "$15,00",
     talla: "XS",
     imagen: prenda07,
+    outfit: outfit07,
     alt: "vestido ajustado celeste",
   },
   {
@@ -88,6 +107,7 @@ const prendas = [
     precio: "$20,00",
     talla: "S",
     imagen: prenda08,
+    outfit: outfit08,
     alt: "top rosado",
   },
   {
@@ -97,6 +117,7 @@ const prendas = [
     precio: "$20,00",
     talla: "XS",
     imagen: prenda09,
+    outfit: outfit09,
     alt: "vestido floral",
   },
   {
@@ -106,6 +127,7 @@ const prendas = [
     precio: "$10,00",
     talla: "S",
     imagen: prenda10,
+    outfit: outfit10,
     alt: "falda de cuadros morada",
   },
   {
@@ -115,6 +137,7 @@ const prendas = [
     precio: "$10,00",
     talla: "S",
     imagen: prenda11,
+    outfit: outfit11,
     alt: "falda de cuadros roja.",
   },
   {
@@ -123,6 +146,7 @@ const prendas = [
     precio: "$10,00",
     talla: "S",
     imagen: prenda12,
+    outfit: outfit12,
     alt: "falda plisada",
   },
 ];
@@ -138,14 +162,25 @@ const prendas = [
       {
         prendas.map((prenda) => (
           <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl bg-superficie">
-            <Image
-              src={prenda.imagen}
-              alt={prenda.alt}
-              class="aspect-4/5 w-full object-cover"
-              widths={[360, 540, 720]}
-              sizes="(min-width: 1024px) 320px, (min-width: 768px) 50vw, 100vw"
-              loading="lazy"
-            />
+            <div class="group relative aspect-4/5 w-full overflow-hidden">
+              <Image
+                src={prenda.imagen}
+                alt={prenda.alt}
+                class="h-full w-full object-cover"
+                widths={[360, 540, 720]}
+                sizes="(min-width: 1024px) 320px, (min-width: 768px) 50vw, 100vw"
+                loading="lazy"
+              />
+
+              <Image
+                src={prenda.outfit}
+                alt={`Outfit con ${prenda.titulo}`}
+                class="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                widths={[360, 540, 720]}
+                sizes="(min-width: 1024px) 320px, (min-width: 768px) 50vw, 100vw"
+                loading="lazy"
+              />
+            </div>
 
             <div class="flex flex-1 flex-col gap-3 p-5">
               <h2 class="font-titulos text-2xl leading-snug text-marca-contraste">
