@@ -120,3 +120,17 @@
       pointer;
   }
 }
+/* 5. Cursor personalizado de Vende tu ropa */
+@media (hover: hover) and (pointer: fine) {
+  .cursor-venta,
+  .cursor-venta * {
+    cursor: url("../../pack/imagenes/cursor-vende-tu-ropa.png") 16 16, auto;
+  }
+
+  .cursor-venta a,
+  .cursor-venta a *,
+  .cursor-venta button,
+  .cursor-venta button * {
+    cursor: url("../../pack/imagenes/cursor-vende-tu-ropa.png") 16 16, pointer;
+  }
+}
