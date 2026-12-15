@@ -7,7 +7,7 @@ import sitemap from "@astrojs/sitemap";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://sabrina.pages.dev",
+  site: "https://sabrina-8od.pages.dev/",
 
   vite: {
     plugins: [tailwindcss()],
